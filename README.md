@@ -6,7 +6,7 @@ codes:-
 tuple1 = (1, 2, 3)
 tuple2 = (4, 5, 6)
 
-#Concatenate them into a nested tuple
+#Concatenate them into a nested tuple 
 nested_tuple = (tuple1, tuple2)
 
 #Print the result
