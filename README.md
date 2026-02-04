@@ -2,7 +2,7 @@
 
 a.  Write a python code to demonstrate concatenating tuples to nested tuples. 
 codes:-
-#define 2 simple tuples    
+#define 2 simple tuples   
 tuple1 = (1, 2, 3)
 tuple2 = (4, 5, 6)
 
