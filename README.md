@@ -301,7 +301,7 @@ arr = np.array([[1, 2], [3, 4]])
 #Add a row
 arr_with_row = np.vstack((arr, [5, 6]))
 
-$Add a column
+#Add a column
 arr_with_col = np.hstack((arr, [[5], [6]]))
 
 print("Array with added row:\n", arr_with_row)
